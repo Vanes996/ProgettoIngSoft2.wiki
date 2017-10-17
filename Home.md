@@ -16,7 +16,6 @@ Testing Feature A|------------------------>|
 
 Debug Bug #x of feature A|-------->|
 
-Stories defined and mapped to 2 releases
 **User stories**
 1. Prima Release:
    * utente inserisce topic digitando, oppure inserisce topic a voce, oppure può scegliere il topic tra quelli proposti, vede il topic novità anche cliccabile;
