@@ -1,5 +1,5 @@
 ## Vision
-[Mockup in pdf](https://drive.google.com/open?id=0B4wG0Ya1wIOCa1hxTnZLdHdXeFk)
+[Mockup in pdf](https://github.com/Vanes996/ProgettoIngSoft2/blob/master/ProgettoIng2.pdf)
 
 L'idea alla base del progetto è quella di creare un portale che risponda alle domande frequenti degli studenti, dando loro le informazioni che non sono riusciti a trovare sul sito dell'università alleviando così il carico di lavoro della segreteria studenti, e diminuendo in tempi di attesa per le risposte.
 ## Components/Architecture
