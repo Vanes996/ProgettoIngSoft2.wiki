@@ -5,7 +5,7 @@ L'idea alla base del progetto è quella di creare un portale che risponda alle d
 ## Components/Architecture
 Per la costruzione del portale verranno usati HTML,CSS,Javascript con Node js e le API di [Dialogflow](https://dialogflow.com/) 
 ## Organization
-La repository inzialmente è formata da 3 branch per lo sviluppo() ed un
+La repository inzialmente è formata da 3 branch per lo sviluppo(Front, Database e Back) ed un branch master dove verranno 
 Branching strategy agreed
 Stories defined and mapped to 2 releases
 Agreed means of communication inside the team (eg, google group)
