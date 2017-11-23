@@ -40,4 +40,4 @@ Mezzi di comunicazione : Telegram
 * Vanes
 * Luca
 
-waffle : https://waffle.io/Vanes996/ProgettoIngSoft2
+[waffle.io]( https://waffle.io/Vanes996/ProgettoIngSoft2)
