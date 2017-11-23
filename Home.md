@@ -28,9 +28,7 @@ Debug Bug #x of feature A|-------->|
    * gestione delle mail dirette alla segreteria perché non si trovano le risposte dentro il nostro servizio.
 Ogni settimana il responsabile segreteria studenti di Povo riceve una mail con un elenco di domande in plain text suddivise per topic (identificato per analisi testo delle singole mail) con la numerosità dei topic e una serie di analytics relative alle visualizzazione delle risposte affinché possa programmare opportune campagne informative verso gli studenti nei periodi indicati delle analytics
 
-Mezzi di comunicazione : Telegram
-
-**Team members**
+## Team members
 
 * Giacomo
 * Lorenzo
@@ -41,3 +39,4 @@ Mezzi di comunicazione : Telegram
 * Luca
 
 [waffle.io]( https://waffle.io/Vanes996/ProgettoIngSoft2)
+Mezzi di comunicazione : Telegram
