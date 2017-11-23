@@ -39,4 +39,5 @@ Ogni settimana il responsabile segreteria studenti di Povo riceve una mail con u
 * Luca
 
 [waffle.io]( https://waffle.io/Vanes996/ProgettoIngSoft2)
+
 Mezzi di comunicazione : Telegram
